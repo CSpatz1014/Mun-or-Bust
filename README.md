@@ -114,3 +114,8 @@ Live Supabase policy execution, real email delivery, cross-device persistence, a
 - Apple home-screen web apps: https://support.apple.com/guide/iphone/iphea86e5236/ios
 
 Independent student-team workspace. Not an official NASA website. Milestone dates are reproduced from the NASA table supplied by the team, not independently verified against a linked challenge page.
+
+
+## Weekly web updates
+
+The **Refresh web references** GitHub Actions workflow checks the engineering links and selected Moon Base Challenge pages every Monday. Run it manually from **Actions** to generate the first snapshot after merging. It publishes `web-updates.json` on the `web-updates` branch without changing the Pages branch or requiring Supabase credentials. The Engineering References page shows which checks succeeded, flags content changes for review, and keeps the last snapshot available on the device if the network is unavailable. Use the linked organizer pages to verify any proposed change to your team calendar.
