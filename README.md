@@ -119,3 +119,13 @@ Independent student-team workspace. Not an official NASA website. Milestone date
 ## Weekly web updates
 
 The **Refresh web references** GitHub Actions workflow checks the engineering links and selected Moon Base Challenge pages every Monday. Run it manually from **Actions** to generate the first snapshot after merging. It publishes `web-updates.json` on the `web-updates` branch without changing the Pages branch or requiring Supabase credentials. The Engineering References page shows which checks succeeded, flags content changes for review, and keeps the last snapshot available on the device if the network is unavailable. Use the linked organizer pages to verify any proposed change to your team calendar.
+
+## Mission dashboard, submission workspace, and offline access
+
+Run `backend/workspace-planning.sql` in Supabase after `backend/mission-upgrade.sql`. This enables task blockers and Word attachments. The rest of the planning additions reuse existing Project Hub records and their access policies.
+
+- **Dashboard** summarizes assigned work, team deadlines, blockers, and reviews that need attention.
+- **Project hub** links requirements to evidence. Engineering budgets accept data volume and delta-v alongside the existing categories. Use a Decision log record to compare orbit options or describe an interface.
+- **Submission checklist** groups deliverables and mentor reviews by phase. Attach drafts and figures and export a Markdown review packet with citations and evidence.
+- **Search** includes tasks, project records, and engineering references. On a trusted browser profile, save a read-only copy of deadline titles, pinned notes, and reference summaries. Attachments remain online. The copy is available from the sign-in screen and is cleared on sign-out.
+- **Minecraft** includes the Artemis Integrity release guide, a route map, and the screenshot gallery. To add an image, create a Design revision in Project Hub, set Subsystem to Minecraft, and attach the screenshot.
