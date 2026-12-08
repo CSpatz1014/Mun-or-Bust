@@ -1,0 +1,48 @@
+name: Refresh web references
+
+on:
+  schedule:
+    - cron: '17 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: web-reference-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check sources and publish the snapshot
+        shell: bash
+        run: |
+          branch=refs/heads/web-updates
+          previous="$RUNNER_TEMP/web-updates-previous.json"
+          snapshot="$RUNNER_TEMP/web-updates.json"
+          printf '{}\n' > "$previous"
+          parent=()
+          if git ls-remote --exit-code origin "$branch"; then
+            git fetch --no-tags origin "$branch"
+            parent=(-p FETCH_HEAD)
+            git show FETCH_HEAD:web-updates.json > "$previous"
+          else
+            status=$?
+            if [[ "$status" != 2 ]]; then exit "$status"; fi
+          fi
+          node scripts/refresh-web-updates.mjs "$previous" "$snapshot"
+          blob=$(git hash-object -w "$snapshot")
+          tree=$(printf '100644 blob %s\tweb-updates.json\n' "$blob" | git mktree)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m 'Refresh weekly web references')
+          git push origin "$commit:$branch"
