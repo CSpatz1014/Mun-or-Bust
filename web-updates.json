@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-12-15T12:00:42.490Z",
+  "sources": [
+    {
+      "title": "Official challenge timeline",
+      "url": "https://moonbasechallenge.org/timeline/",
+      "digest": "e2199a42901db4dfcb7c3d2f8f3808d54ba017ad4c934ec2cbf5996b2f5e078f",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA challenge announcement",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/",
+      "digest": "904e4abb5ded1c7d972aba053b3b2cd490704046aff181aa0e9e93beb8a90cf4",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA Systems Engineering Handbook",
+      "url": "https://www.nasa.gov/reference/systems-engineering-handbook/",
+      "digest": "77fa38cc4c5edf0661e9929525a1bcc8a84c70e220138f61f38ea37e80b7612b",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "Human Integration Design Handbook",
+      "url": "https://www.nasa.gov/human-integration-design-handbook/",
+      "digest": "bb2ba2c1494e734b66026975a874a5e30c566133c2c546744f453187133d0137",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA Moon facts",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "digest": "a63a7d9e2156036673a81b85c4859a646a0fa42adef4ee452098fd9059c943ac",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA Moon base environment",
+      "url": "https://www.nasa.gov/reference/moonbase-environment/",
+      "digest": "8687f6705934794018afbb28c89c2ac7bd8e7a5c6754745e673168884b822dac",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "Lunar regolith hazards",
+      "url": "https://science.nasa.gov/biological-physical/what-hazards-are-caused-by-lunar-regolith/",
+      "digest": "d3b3ba5797ea3ac1b974ef4a8c28a9119f5e9b1fb1ede58e7408d47ee8db9a63",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA small spacecraft power systems",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+      "digest": "71f970d7531e475c1041bfb9e3d5df33e68185d3bd83b161832ec7245b557cd4",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA small spacecraft thermal control",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+      "digest": "20984338a8e10c7f3100c2cd7851fd17e58d8faf7cc4d9736511b120bd4279cc",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NASA small spacecraft communications",
+      "url": "https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/",
+      "digest": "db38be056c3300edfb4692f3db764c36207218582c1d0031f67452cf5bf7efb4",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "NIST SI learning hub",
+      "url": "https://www.nist.gov/pml/owm/si-learning-hub",
+      "digest": "e65621e62cb5750c773cb2b81c50d9cfe4eacfdab75ff1a2855b7f0d50ed3319",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "BIPM measurement units",
+      "url": "https://www.bipm.org/en/measurement-units/",
+      "digest": "2e24dccf1181ed2dbc4f992b0d113e217deff558f18aa0940401daa464eed522",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "Official challenge rules",
+      "url": "https://moonbasechallenge.org/rules/",
+      "digest": "fb6f1c53fc75d422522a7cfc8777ed59a474abae6e936c9fb2b6e164444f19a5",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": []
+    },
+    {
+      "title": "Research for Design",
+      "url": "https://moonbasechallenge.org/how-to-conduct-scholarly-research/",
+      "digest": "8c58e0e4d1f750cb60c73e6c96e86e6246563848b58879ab0ec463ffc4630ad1",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": [
+        {
+          "title": "NASA Moon Base",
+          "url": "https://www.nasa.gov/moonbase/"
+        },
+        {
+          "title": "Moon to Mars Architecture White Papers",
+          "url": "https://www.nasa.gov/moontomarsarchitecture/white-papers/"
+        }
+      ]
+    },
+    {
+      "title": "Communication Networks resources",
+      "url": "https://moonbasechallenge.org/communication-networks/",
+      "digest": "0ffce4652a5600acd4d6bf29d154521ee22b8ed6e9947f8fb33b9e0075663e49",
+      "lastSuccess": "2026-12-15T12:00:42.490Z",
+      "changedAt": null,
+      "resources": [
+        {
+          "title": "Line of sight",
+          "url": "https://www.nasa.gov/communicating-with-missions/lunanet/"
+        },
+        {
+          "title": "Altus-1 (Intuitive Machines, IM-3)",
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/"
+        },
+        {
+          "title": "NavCube3-mini",
+          "url": "https://www.nasa.gov/general/nasa-successfully-acquires-gps-signals-on-moon/"
+        },
+        {
+          "title": "HPSC",
+          "url": "https://www.jpl.nasa.gov/news/hello-universe-nasas-next-gen-space-processor-undergoes-testing/"
+        },
+        {
+          "title": "Communications and Navigation Needs (2025) — NTRS 20250010953",
+          "url": "https://ntrs.nasa.gov/citations/20250010953"
+        },
+        {
+          "title": "Lunar Communications and Navigation Architecture (2023)",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/01/lunar-communications-and-navigation-architecture.pdf"
+        },
+        {
+          "title": "Lunar Reference Frames (2024)",
+          "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-lunar-reference-frames.pdf"
+        },
+        {
+          "title": "Moon Base User’s Guide (2026)",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/04/moon-base-architecture-users-guide.pdf"
+        },
+        {
+          "title": "Explore ↗",
+          "url": "https://www.nasa.gov/moonbase-systems/"
+        },
+        {
+          "title": "Explore ↗",
+          "url": "https://www.nasa.gov/communicating-with-missions/scan-lunar-support/"
+        },
+        {
+          "title": "Explore ↗",
+          "url": "https://www.nasa.gov/goddard/esc/lcrns/"
+        },
+        {
+          "title": "Explore ↗",
+          "url": "https://www.nasa.gov/communicating-with-missions/lunar-mgnss/"
+        },
+        {
+          "title": "Explore ↗",
+          "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "NASA Moon Base",
+      "url": "https://www.nasa.gov/moonbase/"
+    },
+    {
+      "title": "Moon to Mars Architecture White Papers",
+      "url": "https://www.nasa.gov/moontomarsarchitecture/white-papers/"
+    },
+    {
+      "title": "Line of sight",
+      "url": "https://www.nasa.gov/communicating-with-missions/lunanet/"
+    },
+    {
+      "title": "Altus-1 (Intuitive Machines, IM-3)",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/"
+    },
+    {
+      "title": "NavCube3-mini",
+      "url": "https://www.nasa.gov/general/nasa-successfully-acquires-gps-signals-on-moon/"
+    },
+    {
+      "title": "HPSC",
+      "url": "https://www.jpl.nasa.gov/news/hello-universe-nasas-next-gen-space-processor-undergoes-testing/"
+    },
+    {
+      "title": "Communications and Navigation Needs (2025) — NTRS 20250010953",
+      "url": "https://ntrs.nasa.gov/citations/20250010953"
+    },
+    {
+      "title": "Lunar Communications and Navigation Architecture (2023)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/01/lunar-communications-and-navigation-architecture.pdf"
+    },
+    {
+      "title": "Lunar Reference Frames (2024)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/12/acr24-lunar-reference-frames.pdf"
+    },
+    {
+      "title": "Moon Base User’s Guide (2026)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/04/moon-base-architecture-users-guide.pdf"
+    },
+    {
+      "title": "Explore ↗",
+      "url": "https://www.nasa.gov/moonbase-systems/"
+    },
+    {
+      "title": "Explore ↗",
+      "url": "https://www.nasa.gov/communicating-with-missions/scan-lunar-support/"
+    },
+    {
+      "title": "Explore ↗",
+      "url": "https://www.nasa.gov/goddard/esc/lcrns/"
+    },
+    {
+      "title": "Explore ↗",
+      "url": "https://www.nasa.gov/communicating-with-missions/lunar-mgnss/"
+    },
+    {
+      "title": "Explore ↗",
+      "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/"
+    }
+  ]
+}
