@@ -25,7 +25,7 @@ export function renderMinecraft(view, openGallery) {
         <li>The guide lists .NET Framework 4.8, internet access, and at least 4 GB of free disk space. It recommends 16 GB of system RAM and lists Java 17 as bundled.</li>
         <li>If using the ZIP distribution, extract it completely. The release bundles the world and provides the dedicated profile, Forge, and mods during setup.</li>
         <li>The project guide identifies the setup executable as unsigned. Verify it with the project owner, scan it with Windows Security, and compare its SHA-256 with the trusted project value before using it. Stop if the values differ or Windows Security blocks the file.</li>
-        <li>To compare hashes in PowerShell, use <code>Get-FileHash .\\Artemis-Integrity-1.4.2-Setup.exe -Algorithm SHA256</code>. The release PDF and its companion checksum file both list <code class="release-hash">F24A2DBD595B1BB89D802B15F1681A3495140FFC26740BFFA151C186FDA62378</code>. A matching hash confirms the file matches that published checksum.</li>
+        <li>To compare hashes in PowerShell, use <code>Get-FileHash .\\Artemis-Integrity-1.4.2-Setup.exe -Algorithm SHA256</code>. The release PDF and its companion checksum file both list <code class="release-hash">321F8C5A169018A545FFB4EAE86E82F353E51C602353F5755C395C52FE8C3148</code>. A matching hash confirms the file matches that published checksum.</li>
         <li>After setup, enable the <strong>Modded</strong> filter in Launcher Installations if necessary. Play <strong>Artemis - Integrity</strong>, then open <strong>Integrity - Core</strong> in Singleplayer. The campus, village, and range use this save.</li>
       </ol>
     </section>
